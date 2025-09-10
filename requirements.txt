@@ -1,0 +1,18 @@
+# ---- core stack ----
+streamlit>=1.34
+plotly>=6.0
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+SQLAlchemy>=2.0
+statsmodels>=0.14
+faker>=24.0
+
+# ---- optional helpers ----
+pydantic>=2.6
+python-dotenv>=1.0
+prefect>=2.16
+
+# Windows-only utils (skip on Linux build)
+pywin32==311 ; sys_platform == "win32"
+colorama ; sys_platform == "win32"
